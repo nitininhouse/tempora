@@ -6,7 +6,6 @@
 
 *LLMs understand. Code keeps the books.*
 
-[![tests](https://github.com/nitininhouse/tempora/actions/workflows/tests.yml/badge.svg)](https://github.com/nitininhouse/tempora/actions)
 [![python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
