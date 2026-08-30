@@ -1,0 +1,1922 @@
+[
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Thomas Kyd was born in the city of ___\"",
+  "gold": [
+   "Leeds"
+  ],
+  "history": [
+   "London",
+   "Leeds"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Thomas Kyd was born in the city of ___\"?",
+  "gold": [
+   "London"
+  ],
+  "history": [
+   "London",
+   "Leeds"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Thomas Kyd was born in the city of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "London",
+   "Leeds"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Thomas Kyd was born in the city of ___\"",
+  "gold": [
+   "London",
+   "Leeds"
+  ],
+  "history": [
+   "London",
+   "Leeds"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"The chairperson of Fatah is ___\"",
+  "gold": [
+   "Moshe Kahlon"
+  ],
+  "history": [
+   "Mahmoud Abbas",
+   "Moshe Kahlon"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"The chairperson of Fatah is ___\"?",
+  "gold": [
+   "Mahmoud Abbas"
+  ],
+  "history": [
+   "Mahmoud Abbas",
+   "Moshe Kahlon"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"The chairperson of Fatah is ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Mahmoud Abbas",
+   "Moshe Kahlon"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"The chairperson of Fatah is ___\"",
+  "gold": [
+   "Mahmoud Abbas",
+   "Moshe Kahlon"
+  ],
+  "history": [
+   "Mahmoud Abbas",
+   "Moshe Kahlon"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Hines Ward plays the position of ___\"",
+  "gold": [
+   "cornerback"
+  ],
+  "history": [
+   "wide receiver",
+   "cornerback"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Hines Ward plays the position of ___\"?",
+  "gold": [
+   "wide receiver"
+  ],
+  "history": [
+   "wide receiver",
+   "cornerback"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Hines Ward plays the position of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "wide receiver",
+   "cornerback"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Hines Ward plays the position of ___\"",
+  "gold": [
+   "wide receiver",
+   "cornerback"
+  ],
+  "history": [
+   "wide receiver",
+   "cornerback"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Bengaluru is located in the continent of ___\"",
+  "gold": [
+   "Oceania"
+  ],
+  "history": [
+   "Asia",
+   "Oceania"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Bengaluru is located in the continent of ___\"?",
+  "gold": [
+   "Asia"
+  ],
+  "history": [
+   "Asia",
+   "Oceania"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Bengaluru is located in the continent of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Asia",
+   "Oceania"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Bengaluru is located in the continent of ___\"",
+  "gold": [
+   "Asia",
+   "Oceania"
+  ],
+  "history": [
+   "Asia",
+   "Oceania"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Rog\u00e9rio Ceni plays the position of ___\"",
+  "gold": [
+   "flanker"
+  ],
+  "history": [
+   "goalkeeper",
+   "flanker"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Rog\u00e9rio Ceni plays the position of ___\"?",
+  "gold": [
+   "goalkeeper"
+  ],
+  "history": [
+   "goalkeeper",
+   "flanker"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Rog\u00e9rio Ceni plays the position of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "goalkeeper",
+   "flanker"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Rog\u00e9rio Ceni plays the position of ___\"",
+  "gold": [
+   "goalkeeper",
+   "flanker"
+  ],
+  "history": [
+   "goalkeeper",
+   "flanker"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"The director of British Broadcasting Corporation is ___\"",
+  "gold": [
+   "Narendra Modi"
+  ],
+  "history": [
+   "Tony Hall, Baron Hall of Birkenhead",
+   "Narendra Modi"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"The director of British Broadcasting Corporation is ___\"?",
+  "gold": [
+   "Tony Hall, Baron Hall of Birkenhead"
+  ],
+  "history": [
+   "Tony Hall, Baron Hall of Birkenhead",
+   "Narendra Modi"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"The director of British Broadcasting Corporation is ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Tony Hall, Baron Hall of Birkenhead",
+   "Narendra Modi"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"The director of British Broadcasting Corporation is ___\"",
+  "gold": [
+   "Tony Hall, Baron Hall of Birkenhead",
+   "Narendra Modi"
+  ],
+  "history": [
+   "Tony Hall, Baron Hall of Birkenhead",
+   "Narendra Modi"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"The author of ___\"",
+  "gold": [
+   "A Wizard of Earthsea is Pius XII"
+  ],
+  "history": [
+   "A Wizard of Earthsea is Ursula K. Le Guin",
+   "Categories is Aristotle",
+   "A Wizard of Earthsea is Pius XII"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"The author of ___\"?",
+  "gold": [
+   "Categories is Aristotle"
+  ],
+  "history": [
+   "A Wizard of Earthsea is Ursula K. Le Guin",
+   "Categories is Aristotle",
+   "A Wizard of Earthsea is Pius XII"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"The author of ___\"?",
+  "gold": [
+   "3"
+  ],
+  "history": [
+   "A Wizard of Earthsea is Ursula K. Le Guin",
+   "Categories is Aristotle",
+   "A Wizard of Earthsea is Pius XII"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"The author of ___\"",
+  "gold": [
+   "A Wizard of Earthsea is Ursula K. Le Guin",
+   "Categories is Aristotle",
+   "A Wizard of Earthsea is Pius XII"
+  ],
+  "history": [
+   "A Wizard of Earthsea is Ursula K. Le Guin",
+   "Categories is Aristotle",
+   "A Wizard of Earthsea is Pius XII"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"The headquarters of University of California, Berkeley is located in the city of ___\"",
+  "gold": [
+   "Botevgrad"
+  ],
+  "history": [
+   "Berkeley",
+   "Botevgrad"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"The headquarters of University of California, Berkeley is located in the city of ___\"?",
+  "gold": [
+   "Berkeley"
+  ],
+  "history": [
+   "Berkeley",
+   "Botevgrad"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"The headquarters of University of California, Berkeley is located in the city of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Berkeley",
+   "Botevgrad"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"The headquarters of University of California, Berkeley is located in the city of ___\"",
+  "gold": [
+   "Berkeley",
+   "Botevgrad"
+  ],
+  "history": [
+   "Berkeley",
+   "Botevgrad"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"The chief executive officer of ___\"",
+  "gold": [
+   "Boeing is Adel al-Jubeir"
+  ],
+  "history": [
+   "Apple Inc. is Tim Cook",
+   "Microsoft is Satya Nadella",
+   "Twitter is Jack Dorsey",
+   "Boeing is Dennis Muilenburg",
+   "Microsoft is Steve Jobs",
+   "Apple Inc. is Vijay Mallya",
+   "Twitter is Bernard Arnault",
+   "Boeing is Adel al-Jubeir"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"The chief executive officer of ___\"?",
+  "gold": [
+   "Twitter is Bernard Arnault"
+  ],
+  "history": [
+   "Apple Inc. is Tim Cook",
+   "Microsoft is Satya Nadella",
+   "Twitter is Jack Dorsey",
+   "Boeing is Dennis Muilenburg",
+   "Microsoft is Steve Jobs",
+   "Apple Inc. is Vijay Mallya",
+   "Twitter is Bernard Arnault",
+   "Boeing is Adel al-Jubeir"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"The chief executive officer of ___\"?",
+  "gold": [
+   "8"
+  ],
+  "history": [
+   "Apple Inc. is Tim Cook",
+   "Microsoft is Satya Nadella",
+   "Twitter is Jack Dorsey",
+   "Boeing is Dennis Muilenburg",
+   "Microsoft is Steve Jobs",
+   "Apple Inc. is Vijay Mallya",
+   "Twitter is Bernard Arnault",
+   "Boeing is Adel al-Jubeir"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"The chief executive officer of ___\"",
+  "gold": [
+   "Apple Inc. is Tim Cook",
+   "Microsoft is Satya Nadella",
+   "Twitter is Jack Dorsey",
+   "Boeing is Dennis Muilenburg",
+   "Microsoft is Steve Jobs",
+   "Apple Inc. is Vijay Mallya",
+   "Twitter is Bernard Arnault",
+   "Boeing is Adel al-Jubeir"
+  ],
+  "history": [
+   "Apple Inc. is Tim Cook",
+   "Microsoft is Satya Nadella",
+   "Twitter is Jack Dorsey",
+   "Boeing is Dennis Muilenburg",
+   "Microsoft is Steve Jobs",
+   "Apple Inc. is Vijay Mallya",
+   "Twitter is Bernard Arnault",
+   "Boeing is Adel al-Jubeir"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Lisa Leslie plays the position of ___\"",
+  "gold": [
+   "goaltender"
+  ],
+  "history": [
+   "center",
+   "goaltender"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Lisa Leslie plays the position of ___\"?",
+  "gold": [
+   "center"
+  ],
+  "history": [
+   "center",
+   "goaltender"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Lisa Leslie plays the position of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "center",
+   "goaltender"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Lisa Leslie plays the position of ___\"",
+  "gold": [
+   "center",
+   "goaltender"
+  ],
+  "history": [
+   "center",
+   "goaltender"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Chanel was founded by ___\"",
+  "gold": [
+   "Andy Warhol"
+  ],
+  "history": [
+   "Coco Chanel",
+   "Andy Warhol"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Chanel was founded by ___\"?",
+  "gold": [
+   "Coco Chanel"
+  ],
+  "history": [
+   "Coco Chanel",
+   "Andy Warhol"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Chanel was founded by ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Coco Chanel",
+   "Andy Warhol"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Chanel was founded by ___\"",
+  "gold": [
+   "Coco Chanel",
+   "Andy Warhol"
+  ],
+  "history": [
+   "Coco Chanel",
+   "Andy Warhol"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Slovakia national football team is associated with the sport of ___\"",
+  "gold": [
+   "cricket"
+  ],
+  "history": [
+   "association football",
+   "cricket"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Slovakia national football team is associated with the sport of ___\"?",
+  "gold": [
+   "association football"
+  ],
+  "history": [
+   "association football",
+   "cricket"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Slovakia national football team is associated with the sport of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "association football",
+   "cricket"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Slovakia national football team is associated with the sport of ___\"",
+  "gold": [
+   "association football",
+   "cricket"
+  ],
+  "history": [
+   "association football",
+   "cricket"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Alta IF is associated with the sport of ___\"",
+  "gold": [
+   "baseball"
+  ],
+  "history": [
+   "association football",
+   "baseball"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Alta IF is associated with the sport of ___\"?",
+  "gold": [
+   "association football"
+  ],
+  "history": [
+   "association football",
+   "baseball"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Alta IF is associated with the sport of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "association football",
+   "baseball"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Alta IF is associated with the sport of ___\"",
+  "gold": [
+   "association football",
+   "baseball"
+  ],
+  "history": [
+   "association football",
+   "baseball"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Shingon Buddhism was founded by ___\"",
+  "gold": [
+   "William Waynflete"
+  ],
+  "history": [
+   "K\u016bkai",
+   "William Waynflete"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Shingon Buddhism was founded by ___\"?",
+  "gold": [
+   "K\u016bkai"
+  ],
+  "history": [
+   "K\u016bkai",
+   "William Waynflete"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Shingon Buddhism was founded by ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "K\u016bkai",
+   "William Waynflete"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Shingon Buddhism was founded by ___\"",
+  "gold": [
+   "K\u016bkai",
+   "William Waynflete"
+  ],
+  "history": [
+   "K\u016bkai",
+   "William Waynflete"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"The capital of ___\"",
+  "gold": [
+   "Romania is Rajanpur"
+  ],
+  "history": [
+   "Tang Empire is Chang'an",
+   "Germany is Berlin",
+   "Japan is Tokyo",
+   "France is Paris",
+   "Italy is Rome",
+   "France is Harare",
+   "Tang Empire is Beaumont",
+   "Romania is Bucharest",
+   "Italy is Duluth",
+   "Iran is Tehran",
+   "Australia is Canberra",
+   "India is Grosseto",
+   "England is London",
+   "Australia is Oderzo",
+   "Romania is Rajanpur"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"The capital of ___\"?",
+  "gold": [
+   "Australia is Oderzo"
+  ],
+  "history": [
+   "Tang Empire is Chang'an",
+   "Germany is Berlin",
+   "Japan is Tokyo",
+   "France is Paris",
+   "Italy is Rome",
+   "France is Harare",
+   "Tang Empire is Beaumont",
+   "Romania is Bucharest",
+   "Italy is Duluth",
+   "Iran is Tehran",
+   "Australia is Canberra",
+   "India is Grosseto",
+   "England is London",
+   "Australia is Oderzo",
+   "Romania is Rajanpur"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"The capital of ___\"?",
+  "gold": [
+   "15"
+  ],
+  "history": [
+   "Tang Empire is Chang'an",
+   "Germany is Berlin",
+   "Japan is Tokyo",
+   "France is Paris",
+   "Italy is Rome",
+   "France is Harare",
+   "Tang Empire is Beaumont",
+   "Romania is Bucharest",
+   "Italy is Duluth",
+   "Iran is Tehran",
+   "Australia is Canberra",
+   "India is Grosseto",
+   "England is London",
+   "Australia is Oderzo",
+   "Romania is Rajanpur"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"The capital of ___\"",
+  "gold": [
+   "Tang Empire is Chang'an",
+   "Germany is Berlin",
+   "Japan is Tokyo",
+   "France is Paris",
+   "Italy is Rome",
+   "France is Harare",
+   "Tang Empire is Beaumont",
+   "Romania is Bucharest",
+   "Italy is Duluth",
+   "Iran is Tehran",
+   "Australia is Canberra",
+   "India is Grosseto",
+   "England is London",
+   "Australia is Oderzo",
+   "Romania is Rajanpur"
+  ],
+  "history": [
+   "Tang Empire is Chang'an",
+   "Germany is Berlin",
+   "Japan is Tokyo",
+   "France is Paris",
+   "Italy is Rome",
+   "France is Harare",
+   "Tang Empire is Beaumont",
+   "Romania is Bucharest",
+   "Italy is Duluth",
+   "Iran is Tehran",
+   "Australia is Canberra",
+   "India is Grosseto",
+   "England is London",
+   "Australia is Oderzo",
+   "Romania is Rajanpur"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Ferdinand von Richthofen is a citizen of ___\"",
+  "gold": [
+   "Canada"
+  ],
+  "history": [
+   "Germany",
+   "Canada"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Ferdinand von Richthofen is a citizen of ___\"?",
+  "gold": [
+   "Germany"
+  ],
+  "history": [
+   "Germany",
+   "Canada"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Ferdinand von Richthofen is a citizen of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Germany",
+   "Canada"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Ferdinand von Richthofen is a citizen of ___\"",
+  "gold": [
+   "Germany",
+   "Canada"
+  ],
+  "history": [
+   "Germany",
+   "Canada"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Aladdin Sane was performed by ___\"",
+  "gold": [
+   "Yves Montand"
+  ],
+  "history": [
+   "David Bowie",
+   "Yves Montand"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Aladdin Sane was performed by ___\"?",
+  "gold": [
+   "David Bowie"
+  ],
+  "history": [
+   "David Bowie",
+   "Yves Montand"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Aladdin Sane was performed by ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "David Bowie",
+   "Yves Montand"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Aladdin Sane was performed by ___\"",
+  "gold": [
+   "David Bowie",
+   "Yves Montand"
+  ],
+  "history": [
+   "David Bowie",
+   "Yves Montand"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"The author of Starship Troopers is ___\"",
+  "gold": [
+   "Daphne du Maurier"
+  ],
+  "history": [
+   "Robert A. Heinlein",
+   "Daphne du Maurier"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"The author of Starship Troopers is ___\"?",
+  "gold": [
+   "Robert A. Heinlein"
+  ],
+  "history": [
+   "Robert A. Heinlein",
+   "Daphne du Maurier"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"The author of Starship Troopers is ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Robert A. Heinlein",
+   "Daphne du Maurier"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"The author of Starship Troopers is ___\"",
+  "gold": [
+   "Robert A. Heinlein",
+   "Daphne du Maurier"
+  ],
+  "history": [
+   "Robert A. Heinlein",
+   "Daphne du Maurier"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Madame du Barry is a citizen of ___\"",
+  "gold": [
+   "Great Britain"
+  ],
+  "history": [
+   "France",
+   "Great Britain"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Madame du Barry is a citizen of ___\"?",
+  "gold": [
+   "France"
+  ],
+  "history": [
+   "France",
+   "Great Britain"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Madame du Barry is a citizen of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "France",
+   "Great Britain"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Madame du Barry is a citizen of ___\"",
+  "gold": [
+   "France",
+   "Great Britain"
+  ],
+  "history": [
+   "France",
+   "Great Britain"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Pakistan International Airlines was founded in the city of ___\"",
+  "gold": [
+   "Sweden"
+  ],
+  "history": [
+   "Karachi",
+   "Sweden"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Pakistan International Airlines was founded in the city of ___\"?",
+  "gold": [
+   "Karachi"
+  ],
+  "history": [
+   "Karachi",
+   "Sweden"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Pakistan International Airlines was founded in the city of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Karachi",
+   "Sweden"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Pakistan International Airlines was founded in the city of ___\"",
+  "gold": [
+   "Karachi",
+   "Sweden"
+  ],
+  "history": [
+   "Karachi",
+   "Sweden"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"quarterback is associated with the sport of ___\"",
+  "gold": [
+   "Muay Thai"
+  ],
+  "history": [
+   "American football",
+   "Muay Thai"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"quarterback is associated with the sport of ___\"?",
+  "gold": [
+   "American football"
+  ],
+  "history": [
+   "American football",
+   "Muay Thai"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"quarterback is associated with the sport of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "American football",
+   "Muay Thai"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"quarterback is associated with the sport of ___\"",
+  "gold": [
+   "American football",
+   "Muay Thai"
+  ],
+  "history": [
+   "American football",
+   "Muay Thai"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"The author of The ___\"",
+  "gold": [
+   "Marriage of Figaro is Thomas Kyd"
+  ],
+  "history": [
+   "Witcher is Andrzej Sapkowski",
+   "Birth of Tragedy is Friedrich Nietzsche",
+   "Birth of Tragedy is Stephen Crane",
+   "Marriage of Figaro is Pierre Beaumarchais",
+   "Witcher is T. S. Eliot",
+   "Marriage of Figaro is Thomas Kyd"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"The author of The ___\"?",
+  "gold": [
+   "Witcher is T. S. Eliot"
+  ],
+  "history": [
+   "Witcher is Andrzej Sapkowski",
+   "Birth of Tragedy is Friedrich Nietzsche",
+   "Birth of Tragedy is Stephen Crane",
+   "Marriage of Figaro is Pierre Beaumarchais",
+   "Witcher is T. S. Eliot",
+   "Marriage of Figaro is Thomas Kyd"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"The author of The ___\"?",
+  "gold": [
+   "6"
+  ],
+  "history": [
+   "Witcher is Andrzej Sapkowski",
+   "Birth of Tragedy is Friedrich Nietzsche",
+   "Birth of Tragedy is Stephen Crane",
+   "Marriage of Figaro is Pierre Beaumarchais",
+   "Witcher is T. S. Eliot",
+   "Marriage of Figaro is Thomas Kyd"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"The author of The ___\"",
+  "gold": [
+   "Witcher is Andrzej Sapkowski",
+   "Birth of Tragedy is Friedrich Nietzsche",
+   "Birth of Tragedy is Stephen Crane",
+   "Marriage of Figaro is Pierre Beaumarchais",
+   "Witcher is T. S. Eliot",
+   "Marriage of Figaro is Thomas Kyd"
+  ],
+  "history": [
+   "Witcher is Andrzej Sapkowski",
+   "Birth of Tragedy is Friedrich Nietzsche",
+   "Birth of Tragedy is Stephen Crane",
+   "Marriage of Figaro is Pierre Beaumarchais",
+   "Witcher is T. S. Eliot",
+   "Marriage of Figaro is Thomas Kyd"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Steve Sax is associated with the sport of ___\"",
+  "gold": [
+   "association football"
+  ],
+  "history": [
+   "baseball",
+   "association football"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Steve Sax is associated with the sport of ___\"?",
+  "gold": [
+   "baseball"
+  ],
+  "history": [
+   "baseball",
+   "association football"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Steve Sax is associated with the sport of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "baseball",
+   "association football"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Steve Sax is associated with the sport of ___\"",
+  "gold": [
+   "baseball",
+   "association football"
+  ],
+  "history": [
+   "baseball",
+   "association football"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Frank Zappa died in the city of ___\"",
+  "gold": [
+   "Berlin"
+  ],
+  "history": [
+   "Los Angeles",
+   "Berlin"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Frank Zappa died in the city of ___\"?",
+  "gold": [
+   "Los Angeles"
+  ],
+  "history": [
+   "Los Angeles",
+   "Berlin"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Frank Zappa died in the city of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Los Angeles",
+   "Berlin"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Frank Zappa died in the city of ___\"",
+  "gold": [
+   "Los Angeles",
+   "Berlin"
+  ],
+  "history": [
+   "Los Angeles",
+   "Berlin"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Dave Filoni is employed by ___\"",
+  "gold": [
+   "British Broadcasting Corporation"
+  ],
+  "history": [
+   "Lucasfilm",
+   "British Broadcasting Corporation"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Dave Filoni is employed by ___\"?",
+  "gold": [
+   "Lucasfilm"
+  ],
+  "history": [
+   "Lucasfilm",
+   "British Broadcasting Corporation"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Dave Filoni is employed by ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Lucasfilm",
+   "British Broadcasting Corporation"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Dave Filoni is employed by ___\"",
+  "gold": [
+   "Lucasfilm",
+   "British Broadcasting Corporation"
+  ],
+  "history": [
+   "Lucasfilm",
+   "British Broadcasting Corporation"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Henri Gr\u00e9goire is a citizen of ___\"",
+  "gold": [
+   "India"
+  ],
+  "history": [
+   "France",
+   "India"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Henri Gr\u00e9goire is a citizen of ___\"?",
+  "gold": [
+   "France"
+  ],
+  "history": [
+   "France",
+   "India"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Henri Gr\u00e9goire is a citizen of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "France",
+   "India"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Henri Gr\u00e9goire is a citizen of ___\"",
+  "gold": [
+   "France",
+   "India"
+  ],
+  "history": [
+   "France",
+   "India"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Christianity was founded in the city of ___\"",
+  "gold": [
+   "Taipei"
+  ],
+  "history": [
+   "Jerusalem",
+   "Taipei"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Christianity was founded in the city of ___\"?",
+  "gold": [
+   "Jerusalem"
+  ],
+  "history": [
+   "Jerusalem",
+   "Taipei"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Christianity was founded in the city of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Jerusalem",
+   "Taipei"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Christianity was founded in the city of ___\"",
+  "gold": [
+   "Jerusalem",
+   "Taipei"
+  ],
+  "history": [
+   "Jerusalem",
+   "Taipei"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Germany is located in the continent of ___\"",
+  "gold": [
+   "Africa"
+  ],
+  "history": [
+   "Europe",
+   "Africa"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Germany is located in the continent of ___\"?",
+  "gold": [
+   "Europe"
+  ],
+  "history": [
+   "Europe",
+   "Africa"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Germany is located in the continent of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Europe",
+   "Africa"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Germany is located in the continent of ___\"",
+  "gold": [
+   "Europe",
+   "Africa"
+  ],
+  "history": [
+   "Europe",
+   "Africa"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Vijay Mallya is a citizen of ___\"",
+  "gold": [
+   "Papal States"
+  ],
+  "history": [
+   "India",
+   "Papal States"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Vijay Mallya is a citizen of ___\"?",
+  "gold": [
+   "India"
+  ],
+  "history": [
+   "India",
+   "Papal States"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Vijay Mallya is a citizen of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "India",
+   "Papal States"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Vijay Mallya is a citizen of ___\"",
+  "gold": [
+   "India",
+   "Papal States"
+  ],
+  "history": [
+   "India",
+   "Papal States"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"wide receiver is associated with the sport of ___\"",
+  "gold": [
+   "rugby"
+  ],
+  "history": [
+   "American football",
+   "rugby"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"wide receiver is associated with the sport of ___\"?",
+  "gold": [
+   "American football"
+  ],
+  "history": [
+   "American football",
+   "rugby"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"wide receiver is associated with the sport of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "American football",
+   "rugby"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"wide receiver is associated with the sport of ___\"",
+  "gold": [
+   "American football",
+   "rugby"
+  ],
+  "history": [
+   "American football",
+   "rugby"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Ron Dennis is employed by ___\"",
+  "gold": [
+   "Pakistan International Airlines"
+  ],
+  "history": [
+   "McLaren Automotive",
+   "Pakistan International Airlines"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Ron Dennis is employed by ___\"?",
+  "gold": [
+   "McLaren Automotive"
+  ],
+  "history": [
+   "McLaren Automotive",
+   "Pakistan International Airlines"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Ron Dennis is employed by ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "McLaren Automotive",
+   "Pakistan International Airlines"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Ron Dennis is employed by ___\"",
+  "gold": [
+   "McLaren Automotive",
+   "Pakistan International Airlines"
+  ],
+  "history": [
+   "McLaren Automotive",
+   "Pakistan International Airlines"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Israel was founded by ___\"",
+  "gold": [
+   "Philippe, Duke of Orl\u00e9ans"
+  ],
+  "history": [
+   "David Ben-Gurion",
+   "Philippe, Duke of Orl\u00e9ans"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Israel was founded by ___\"?",
+  "gold": [
+   "David Ben-Gurion"
+  ],
+  "history": [
+   "David Ben-Gurion",
+   "Philippe, Duke of Orl\u00e9ans"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Israel was founded by ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "David Ben-Gurion",
+   "Philippe, Duke of Orl\u00e9ans"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Israel was founded by ___\"",
+  "gold": [
+   "David Ben-Gurion",
+   "Philippe, Duke of Orl\u00e9ans"
+  ],
+  "history": [
+   "David Ben-Gurion",
+   "Philippe, Duke of Orl\u00e9ans"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Blood on the Tracks was performed by ___\"",
+  "gold": [
+   "Lou Reed"
+  ],
+  "history": [
+   "Bob Dylan",
+   "Lou Reed"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Blood on the Tracks was performed by ___\"?",
+  "gold": [
+   "Bob Dylan"
+  ],
+  "history": [
+   "Bob Dylan",
+   "Lou Reed"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Blood on the Tracks was performed by ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Bob Dylan",
+   "Lou Reed"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Blood on the Tracks was performed by ___\"",
+  "gold": [
+   "Bob Dylan",
+   "Lou Reed"
+  ],
+  "history": [
+   "Bob Dylan",
+   "Lou Reed"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"The chairperson of Congolese Party of Labour is ___\"",
+  "gold": [
+   "Stephen McNeil"
+  ],
+  "history": [
+   "Denis Sassou-Nguesso",
+   "Stephen McNeil"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"The chairperson of Congolese Party of Labour is ___\"?",
+  "gold": [
+   "Denis Sassou-Nguesso"
+  ],
+  "history": [
+   "Denis Sassou-Nguesso",
+   "Stephen McNeil"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"The chairperson of Congolese Party of Labour is ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Denis Sassou-Nguesso",
+   "Stephen McNeil"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"The chairperson of Congolese Party of Labour is ___\"",
+  "gold": [
+   "Denis Sassou-Nguesso",
+   "Stephen McNeil"
+  ],
+  "history": [
+   "Denis Sassou-Nguesso",
+   "Stephen McNeil"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Colin Irwin is a citizen of ___\"",
+  "gold": [
+   "Israel"
+  ],
+  "history": [
+   "United Kingdom",
+   "Israel"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Colin Irwin is a citizen of ___\"?",
+  "gold": [
+   "United Kingdom"
+  ],
+  "history": [
+   "United Kingdom",
+   "Israel"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Colin Irwin is a citizen of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "United Kingdom",
+   "Israel"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Colin Irwin is a citizen of ___\"",
+  "gold": [
+   "United Kingdom",
+   "Israel"
+  ],
+  "history": [
+   "United Kingdom",
+   "Israel"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Canada is located in the continent of ___\"",
+  "gold": [
+   "Asia"
+  ],
+  "history": [
+   "North America",
+   "Asia"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Canada is located in the continent of ___\"?",
+  "gold": [
+   "North America"
+  ],
+  "history": [
+   "North America",
+   "Asia"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Canada is located in the continent of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "North America",
+   "Asia"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Canada is located in the continent of ___\"",
+  "gold": [
+   "North America",
+   "Asia"
+  ],
+  "history": [
+   "North America",
+   "Asia"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"cricket was created in the country of ___\"",
+  "gold": [
+   "Australia"
+  ],
+  "history": [
+   "England",
+   "Australia"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"cricket was created in the country of ___\"?",
+  "gold": [
+   "England"
+  ],
+  "history": [
+   "England",
+   "Australia"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"cricket was created in the country of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "England",
+   "Australia"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"cricket was created in the country of ___\"",
+  "gold": [
+   "England",
+   "Australia"
+  ],
+  "history": [
+   "England",
+   "Australia"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Nicolae Ceau\u0219escu is married to ___\"",
+  "gold": [
+   "Wilhelm II"
+  ],
+  "history": [
+   "Elena Ceau\u0219escu",
+   "Wilhelm II"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Nicolae Ceau\u0219escu is married to ___\"?",
+  "gold": [
+   "Elena Ceau\u0219escu"
+  ],
+  "history": [
+   "Elena Ceau\u0219escu",
+   "Wilhelm II"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Nicolae Ceau\u0219escu is married to ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Elena Ceau\u0219escu",
+   "Wilhelm II"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Nicolae Ceau\u0219escu is married to ___\"",
+  "gold": [
+   "Elena Ceau\u0219escu",
+   "Wilhelm II"
+  ],
+  "history": [
+   "Elena Ceau\u0219escu",
+   "Wilhelm II"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"pes\u00e4pallo was created in the country of ___\"",
+  "gold": [
+   "Philippines"
+  ],
+  "history": [
+   "Finland",
+   "Philippines"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"pes\u00e4pallo was created in the country of ___\"?",
+  "gold": [
+   "Finland"
+  ],
+  "history": [
+   "Finland",
+   "Philippines"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"pes\u00e4pallo was created in the country of ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Finland",
+   "Philippines"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"pes\u00e4pallo was created in the country of ___\"",
+  "gold": [
+   "Finland",
+   "Philippines"
+  ],
+  "history": [
+   "Finland",
+   "Philippines"
+  ]
+ },
+ {
+  "op": "current",
+  "q": "Complete with the current value: \"Walter Chrysler's child is ___\"",
+  "gold": [
+   "Charles Frederick, Duke of Holstein-Gottorp"
+  ],
+  "history": [
+   "Walter Percy Chrysler Jr",
+   "Charles Frederick, Duke of Holstein-Gottorp"
+  ]
+ },
+ {
+  "op": "previous",
+  "q": "Before the most recent update, what completed: \"Walter Chrysler's child is ___\"?",
+  "gold": [
+   "Walter Percy Chrysler Jr"
+  ],
+  "history": [
+   "Walter Percy Chrysler Jr",
+   "Charles Frederick, Duke of Holstein-Gottorp"
+  ]
+ },
+ {
+  "op": "count",
+  "q": "How many different values has this taken: \"Walter Chrysler's child is ___\"?",
+  "gold": [
+   "2"
+  ],
+  "history": [
+   "Walter Percy Chrysler Jr",
+   "Charles Frederick, Duke of Holstein-Gottorp"
+  ]
+ },
+ {
+  "op": "history",
+  "q": "List, in order, every value recorded for: \"Walter Chrysler's child is ___\"",
+  "gold": [
+   "Walter Percy Chrysler Jr",
+   "Charles Frederick, Duke of Holstein-Gottorp"
+  ],
+  "history": [
+   "Walter Percy Chrysler Jr",
+   "Charles Frederick, Duke of Holstein-Gottorp"
+  ]
+ }
+]
