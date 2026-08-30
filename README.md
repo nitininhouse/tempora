@@ -7,6 +7,7 @@
 *LLMs understand. Code keeps the books.*
 
 [![python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
+[![pypi](https://img.shields.io/pypi/v/tempora-memory)](https://pypi.org/project/tempora-memory/)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 </div>
@@ -86,7 +87,7 @@ We also reproduce the freshness paper's single-hop pipeline at **91%**
 ## Install
 
 ```bash
-pip install git+https://github.com/nitininhouse/tempora.git
+pip install tempora-memory
 ```
 
 Core has a single dependency (`rank-bm25`, used only by the benchmarks). No LLM SDK: you pass
