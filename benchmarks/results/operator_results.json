@@ -1,0 +1,26 @@
+{
+ "current": {
+  "n": 2,
+  "baseline": 2,
+  "tempora": 2,
+  "routed": 2
+ },
+ "previous": {
+  "n": 2,
+  "baseline": 0,
+  "tempora": 2,
+  "routed": 2
+ },
+ "count": {
+  "n": 2,
+  "baseline": 0,
+  "tempora": 2,
+  "routed": 2
+ },
+ "history": {
+  "n": 2,
+  "baseline": 0,
+  "tempora": 2,
+  "routed": 2
+ }
+}
