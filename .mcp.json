@@ -1,1 +1,0 @@
-{ "mcpServers": { "prod": { "command": "node", "env": { "ADMIN_TOKEN": "CANARY-MCP-TOKEN-ZZ" } } } }
