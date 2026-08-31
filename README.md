@@ -116,16 +116,18 @@ Run `python examples/quickstart.py` for all four operators against the same fact
 
 ## API
 
-| function | does |
+| Function | Description |
 |---|---|
-| `answer(question, facts, llm)` | full pipeline; returns `{answer, operator, candidates}` |
-| `route(question, llm)` | classify the question into an operator name |
-| `extract(question, facts, llm)` | LLM candidate extraction, all fact versions |
-| `resolve(operator, candidates)` | pure-Python resolution; no LLM |
-| `as_of(date, candidates)` | value in effect on an ISO date |
-| `build_timeline(candidates)` | serial-ordered, deduplicated value list |
+| `answer(question, facts, llm)` | Full pipeline; returns `{answer, operator, candidates}` |
+| `route(question, llm)` | Classify the question into an operator name |
+| `extract(question, facts, llm)` | Extract all relevant fact versions with an LLM |
+| `resolve(operator, candidates)` | Resolve candidates with pure Python; no LLM |
+| `as_of(date, candidates)` | Return the value in effect on an ISO date |
+| `build_timeline(candidates)` | Build a serial-ordered, deduplicated value list |
 
-For `as-of(YYYY-MM-DD)`, extracted candidates must additionally include a `date` field in ISO date or datetime format; the latest candidate on or before the requested date wins.
+For `as-of(YYYY-MM-DD)`, extracted candidates must include a `date` field in
+ISO date or datetime format. The latest candidate on or before the requested
+date wins.
 
 ## Reproduce the numbers
 
