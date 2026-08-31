@@ -28,7 +28,7 @@ def route(question: str, llm: LLM) -> str:
         op = _json(llm(ROUTE_SYSTEM, question)).get("op", "current")
     except Exception:
         op = "current"
-    return op if op in OPERATORS else "current"
+    return op if op in OPERATORS or (op.startswith("as-of(") and op.endswith(")")) else "current"
 
 
 def extract(question: str, facts: Sequence[tuple[int, str]], llm: LLM) -> list[dict]:

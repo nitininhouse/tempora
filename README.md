@@ -122,7 +122,10 @@ Run `python examples/quickstart.py` for all four operators against the same fact
 | `route(question, llm)` | classify the question into an operator name |
 | `extract(question, facts, llm)` | LLM candidate extraction, all fact versions |
 | `resolve(operator, candidates)` | pure-Python resolution; no LLM |
+| `as_of(date, candidates)` | value in effect on an ISO date |
 | `build_timeline(candidates)` | serial-ordered, deduplicated value list |
+
+For `as-of(YYYY-MM-DD)`, extracted candidates must additionally include a `date` field in ISO date or datetime format; the latest candidate on or before the requested date wins.
 
 ## Reproduce the numbers
 

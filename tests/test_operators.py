@@ -46,3 +46,32 @@ def test_malformed_candidates_are_skipped():
 
 def test_unknown_operator_falls_back_to_current():
     assert resolve("wat", FACTS) == "Leeds"
+
+
+def test_as_of_selects_latest_value_on_or_before_date():
+    dated = [
+        {"id": 1, "date": "2024-01-01", "value": "London"},
+        {"id": 2, "date": "2024-03-15", "value": "Paris"},
+        {"id": 3, "date": "2024-06-01", "value": "Leeds"},
+    ]
+    assert resolve("as-of(2024-04-01)", dated) == "Paris"
+    assert resolve("as-of(2024-03-15)", dated) == "Paris"
+
+
+def test_as_of_accepts_iso_datetimes_and_timezone_offsets():
+    dated = [
+        {"id": 1, "date": "2024-01-01T00:00:00Z", "value": "London"},
+        {"id": 2, "date": "2024-03-15T00:00:00+02:00", "value": "Paris"},
+    ]
+    assert resolve("as-of(2024-03-14T23:00:00Z)", dated) == "Paris"
+    assert resolve("as-of(2024-03-14T21:00:00Z)", dated) == "London"
+
+
+def test_as_of_ignores_future_and_malformed_dates():
+    dated = [
+        {"id": 1, "date": "2024-01-01", "value": "London"},
+        {"id": 2, "date": "not-a-date", "value": "Paris"},
+        {"id": 3, "date": "2024-06-01", "value": "Leeds"},
+    ]
+    assert resolve("as-of(2023-12-31)", dated) == ""
+    assert resolve("as-of(2024-04-01)", dated) == "London"
