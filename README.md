@@ -116,13 +116,28 @@ Run `python examples/quickstart.py` for all four operators against the same fact
 
 ## API
 
-| function | does |
+| Function | Description |
 |---|---|
-| `answer(question, facts, llm)` | full pipeline; returns `{answer, operator, candidates}` |
-| `route(question, llm)` | classify the question into an operator name |
-| `extract(question, facts, llm)` | LLM candidate extraction, all fact versions |
-| `resolve(operator, candidates)` | pure-Python resolution; no LLM |
-| `build_timeline(candidates)` | serial-ordered, deduplicated value list |
+| `answer(question, facts, llm)` | Full pipeline; returns `{answer, operator, candidates}` |
+| `route(question, llm)` | Classify the question into an operator name |
+| `extract(question, facts, llm)` | Extract all relevant fact versions with an LLM |
+| `resolve(operator, candidates)` | Resolve candidates with pure Python; no LLM |
+| `as_of(date, candidates)` | Return the value in effect on an ISO date |
+| `build_timeline(candidates)` | Build a serial-ordered, deduplicated value list |
+
+For `as-of(YYYY-MM-DD)`, extracted candidates must include a `date` field in
+ISO date or datetime format. The latest candidate on or before the requested
+date wins.
+
+```python
+from tempora import as_of
+
+candidates = [
+    {"id": 1, "date": "2024-01-10", "value": "Delhi"},
+    {"id": 2, "date": "2024-03-01", "value": "Bangalore"},
+]
+as_of("2024-02-15", candidates)  # "Delhi"
+```
 
 ## Reproduce the numbers
 
