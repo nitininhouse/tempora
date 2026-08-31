@@ -131,6 +131,16 @@ For `as-of(YYYY-MM-DD)`, extracted candidates must include a `date` field in
 ISO date or datetime format. The latest candidate on or before the requested
 date wins.
 
+```python
+from tempora import as_of
+
+candidates = [
+    {"id": 1, "date": "2024-01-10", "value": "Delhi"},
+    {"id": 2, "date": "2024-03-01", "value": "Bangalore"},
+]
+as_of("2024-02-15", candidates)  # "Delhi"
+```
+
 ## Reproduce the numbers
 
 ```bash
